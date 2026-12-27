@@ -1,2 +1,3 @@
 # walkasone-web
-walkasone main site (GitHub Pages)
+
+walkasone main site, served at https://www.walkas.one
